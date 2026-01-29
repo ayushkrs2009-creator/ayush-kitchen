@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush's Kitchen | Premium Dining</title>
+  <style>
+    /* Clean Reset */
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: #4a1c1c;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Hero Branding */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #e09f3e;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    /* Layout Containers */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* The Popping Card Effect */
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 30px;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #e09f3e;
+    }
+
+    h2 { color: #4a1c1c; border-bottom: 2px solid #e09f3e; display: inline-block; padding-bottom: 5px; }
+
+    /* Menu Styling */
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .price { color: #e09f3e; font-weight: bold; font-size: 1.2rem; }
+
+    /* Footer */
+    footer {
+      background-color: #4a1c1c;
+      color: white;
+      text-align: center;
+      padding: 40px;
+      margin-top: 50px;
+    }
+    .dev-name { color: #e09f3e; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AYUSH'S KITCHEN</h1>
+    <p>Maheshtala's Finest Culinary Experience</p>
+  </header>
+
+  <section class="hero">
+    <h2 style="color:white; border:none; font-size: 3rem;">Taste the Extraordinary</h2>
+    <p style="color:white; font-size: 1.2rem;">Authentic Flavors | Modern Presentation</p>
+  </section>
+
+  <div class="container">
+    
+    <section class="card">
+      <h2>Our Story</h2>
+      <p>Founded in 2026, <strong>Ayush's Kitchen</strong> was born out of a passion for authentic Indian spices and global cooking techniques. We believe that every plate should be a work of art. Our chefs use only farm-fresh ingredients to ensure every bite is a memory in the making.</p>
+    </section>
+
+    <section class="card">
+      <h2>Chef's Special Menu</h2>
+      
+      <div class="menu-item">
+        <div>
+          <strong>Saffron Malai Tikka</strong>
+          <p>Creamy paneer marinated in royal saffron and grilled in a clay oven.</p>
+        </div>
+        <div class="price">₹420</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Old Town Dum Biryani</strong>
+          <p>Traditional slow-cooked rice with aromatic spices and secret herbs.</p>
+        </div>
+        <div class="price">₹550</div>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Gulkand Chocolate Mousse</strong>
+          <p>A fusion dessert of dark chocolate and sweet rose petal preserve.</p>
+        </div>
+        <div class="price">₹280</div>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>Visit Us</h2>
+      <p><strong>Address:</strong> 123 Food Street, Maheshtala, West Bengal</p>
+      <p><strong>Timing:</strong> 12:00 PM to 11:00 PM</p>
+      <p><strong>Reservations:</strong> +91 98765 43210</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Created for School Project by <span class="dev-name">ADITYA SINGH</span></p>
+    <p>&copy; 2026 Ayush's Kitchen. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
